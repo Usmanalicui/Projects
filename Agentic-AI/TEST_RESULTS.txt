@@ -1,0 +1,13 @@
+Agentic-AI automated verification
+Date: 2026-07-23
+
+7 tests passed:
+- all official tools load
+- IDs are not treated as dates or additive measures
+- date parts remain dimensions
+- repeated business identifiers are separated from row identifiers
+- binary adverse flags such as attrition=Yes are discovered generically
+- automatic discovery, professional charts, reports and Power BI assets work end to end
+- failed requested file loading stops the plan before stale-data analysis
+- SQL access is read-only
+- dataset descriptive summary works

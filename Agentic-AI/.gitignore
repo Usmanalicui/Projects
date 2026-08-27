@@ -1,0 +1,15 @@
+.env
+__pycache__/
+*.pyc
+.DS_Store
+charts/*.png
+charts/*.json
+reports/*
+models/*
+powerbi_exports/*
+memory/*.json
+!charts/.gitkeep
+!reports/.gitkeep
+!models/.gitkeep
+!powerbi_exports/.gitkeep
+!memory/.gitkeep
